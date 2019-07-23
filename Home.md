@@ -1,7 +1,7 @@
 You are likely here to get custom item models to work. not to worry, i will show you how. 
 First navigate to the diamond_hoe.json in the models folder and open it. 
 It should look like this
-![](https://imgur.com/a/jP1Tq2C)
+https://imgur.com/a/jP1Tq2C
 Then press control and f and go to replace
 Put in the first box diamond_hoe
 Put in the second the tool you want and hit replace all.https://imgur.com/a/RNw63Kz
